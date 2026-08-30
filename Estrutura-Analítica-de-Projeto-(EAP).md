@@ -51,5 +51,73 @@ Registrar o último movimento do peão adversário e permitir a captura en passa
 ### 3.2.1 Desenvolver validador de xeque
 ### 3.2.2 Desenvolver validador de xeque mate
 ### 3.2.3 Desenvolver validador de empate
-# 4. Inteligencia artificial
+# 4. Inteligência Artificial
+## 4.1 Infraestrutura do agente de IA
+### 4.1.1 Interface do agente
+### 4.1.2 Integração com estado do jogo
+### 4.1.3 Representação de movimentos
+### 4.1.4 Validação de movimentos
+
+## 4.2 Agente de movimentos aleatórios (para Demo?)
+### 4.2.1 Geração de movimentos
+### 4.2.2 Seleção aleatória
+### 4.2.3 Execução da jogada
+### 4.2.4 Integração com interface
+### 4.2.5 Testes
+
+## 4.3 Definição da representação do estado e movimentos
+Como o estado do jogo será representado, importante pra aplicar o algoritmo de busca.
+### 4.3.1 Representação do estado (conversa com a 4.1)
+### 4.3.2 Cópia do estado
+### 4.3.3 Aplicação de movimentos
+### 4.3.4 Reversão de movimentos
+### 4.3.5 Geração de sucessores
+
+## 4.4 Função de avaliação
+Critérios para o algoritmo decidir a sua jogada.
+### 4.4.1 Avaliação material
+### 4.4.2 Avaliação posicional
+### 4.4.3 Mobilidade e controle do centro
+### 4.4.4 Estados terminais
+### 4.4.5 Composição da avaliação
+
+## 4.5 Minimax
+Algoritmo de busca mais comumente usado
+### 4.5.1 Estrutura recursiva
+### 4.5.2 Expansão da árvore
+Representado como árvore mas não precisa ser estruturalmente uma árvore vai depender do 4.3
+### 4.5.3 Avaliação dos nós
+### 4.5.4 Propagação dos valores
+### 4.5.5 Seleção da jogada
+### 4.5.6 Controle de profundidade
+### 4.5.7 Testes
+
+## 4.6 Alpha-Beta Pruning 
+É uma otimização do Minimax (Para a dificuldade e desempenho da IA #opicional#)
+### 4.6.1 Implementação de Alpha
+### 4.6.2 Implementação de Beta
+### 4.6.3 Condição de poda
+### 4.6.4 Ordenação de movimentos
+### 4.6.5 Configuração
+### 4.6.6 Testes de desempenho
+
+## 4.7 Níveis de dificuldade
+dificuldade básica item 4.2
+### 4.7.1 Definição dos níveis
+### 4.7.2 Configuração da profundidade
+### 4.7.3 Configuração da estratégia
+### 4.7.4 Integração com interface
+
+## 4.8 Integração da IA
+### 4.8.1 Fluxo de turnos
+### 4.8.2 Jogador × IA
+### 4.8.3 IA × IA
+### 4.8.4 Integração com interface
+
+## 4.9 Testes e avaliação
+### 4.9.1 Testes funcionais
+### 4.9.2 Testes de integração
+### 4.9.3 Testes de desempenho
+### 4.9.4 Testes de qualidade das decisões
+
 # 5. Interface Gráfica
