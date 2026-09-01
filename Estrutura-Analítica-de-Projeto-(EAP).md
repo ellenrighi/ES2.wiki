@@ -18,6 +18,13 @@ Rodar suíte de testes do motor de jogo no pipeline, bloqueando merges com falha
 Executar análise estática de código e checagem de formatação padronizada
 ### 2.2.5 Empacotamento do executável e release (CD)
 Compilar o executável Python (PyInstaller), publicar no GitHub Releases e integrar o link de download com a landing page na Vercel
+## 2.3 Modelagem e Representação de Dados
+### 2.3.1 Escolha da representação do tabuleiro 
+### 2.3.2 Representação das peças 
+### 2.3.3 Informações do estado da partida 
+## 2.4 Definição de Linguagens e Protocolos de Comunicação
+### 2.4.1 Escolha das tecnologias utilizadas 
+### 2.4.2 Comunicação entre motor , IA e interface 
 # 3. Motor do jogo
 ## 3.1 Implementar regras de movimentação das peças
 ### 3.1.0 Estudar regras de movimentação das peças, xeque, xeque mate e empate
