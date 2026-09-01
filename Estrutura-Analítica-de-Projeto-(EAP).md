@@ -3,8 +3,6 @@
 ### 1.1.1 Requisitos funcionais e não funcionais
 ### 1.1.2 Documento de especificação de requisitos
 ## 1.2 EAP (Estrutura Analítica do Projeto)
-### 1.2.1 Decomposição em pacotes de trabalho
-### 1.2.2 Dicionário da EAP
 ## 1.3 Estimativas de Esforço
 ### 1.3.1 Estimativa via Análise de Pontos de Função (APF)
 ### 1.3.2 Estimativa via Planning Poker (pacotes de trabalho da EAP)
