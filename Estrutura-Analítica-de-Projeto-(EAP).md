@@ -1,4 +1,30 @@
 # 1. Gerenciamento do projeto
+## 1.1 Requisitos
+### 1.1.1 Requisitos funcionais e não funcionais
+### 1.1.2 Documento de especificação de requisitos
+## 1.2 EAP (Estrutura Analítica do Projeto)
+### 1.2.1 Decomposição em pacotes de trabalho
+### 1.2.2 Dicionário da EAP
+## 1.3 Estimativas de Esforço
+### 1.3.1 Estimativa via Análise de Pontos de Função (APF)
+### 1.3.2 Estimativa via Planning Poker (pacotes de trabalho da EAP)
+## 1.4 Custo e Orçamento
+### 1.4.1 Cálculo de custos do projeto
+### 1.4.2 Definição do orçamento (linha de base)
+## 1.5 Cronograma de Desenvolvimento
+### 1.5.1 Sequenciamento das atividades
+### 1.5.2 Gráfico de Gantt
+### 1.5.3 Reuniões de equipe
+## 1.6 Análise de Riscos
+### 1.6.1 Listagem de riscos
+### 1.6.2 Probabilidade x Impacto e priorização por exposição
+### 1.6.3 Planos de contenção e contingência
+## 1.7 Monitoramento e Controle
+### 1.7.1 Burndown Chart (por iteração)
+### 1.7.2 Análise de Valor Agregado (ao final de cada iteração)
+## 1.8 Demonstração
+### 1.8.1 Demo**
+### 1.8.2 Apresentações**
 # 2. Arquitetura e ambiente
 ## 2.1 Repositório de código
 ### 2.1.1 Inicialização e estruturação do projeto
