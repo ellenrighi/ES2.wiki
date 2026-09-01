@@ -121,3 +121,44 @@ dificuldade básica item 4.2
 ### 4.9.4 Testes de qualidade das decisões
 
 # 5. Interface Gráfica
+## 5.1 Estrutura da interface
+### 5.1.1 Definição da biblioteca gráfica
+### 5.1.2 Organização das telas
+
+## 5.2 Tabuleiro e peças
+### 5.2.1 Renderização do tabuleiro
+### 5.2.2 Renderização das peças
+### 5.2.3 Atualização após jogadas
+
+## 5.3 Interação do jogador
+### 5.3.1 Seleção de peças e casas
+### 5.3.2 Envio da jogada para validação
+### 5.3.3 Feedback de jogadas inválidas
+
+## 5.4 Informações da partida
+### 5.4.1 Indicação do turno
+### 5.4.2 Destaque de movimentos
+### 5.4.3 Indicação de xeque
+
+## 5.5 Menu e configuração
+### 5.5.1 Tela inicial
+### 5.5.2 Configuração da partida
+### 5.5.3 Início de nova partida
+
+## 5.6 Integração com motor e IA
+### 5.6.1 Integração GUI × Motor
+### 5.6.2 Integração GUI × IA
+
+## 5.7 Movimentações especiais
+### 5.7.1 Promoção do peão
+### 5.7.2 Atualização visual de roque e en passant
+
+## 5.8 Fim de jogo
+### 5.8.1 Exibição do resultado
+### 5.8.2 Reinício ou retorno ao menu
+
+## 5.9 Testes da interface
+### 5.9.1 Testes de interação
+### 5.9.2 Testes de integração
+
+
