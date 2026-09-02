@@ -20,9 +20,7 @@
 ## 1.7 Monitoramento e Controle
 ### 1.7.1 Burndown Chart (por iteração)
 ### 1.7.2 Análise de Valor Agregado (ao final de cada iteração)
-## 1.8 Demonstração
-### 1.8.1 Demo**
-### 1.8.2 Apresentações**
+## 1.8 Apresentações
 # 2. Arquitetura e ambiente
 ## 2.1 Repositório de código
 ### 2.1.1 Inicialização e estruturação do projeto
