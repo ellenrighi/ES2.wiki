@@ -80,8 +80,8 @@ Registrar o último movimento do peão adversário e permitir a captura en passa
 ### 3.2.2 Desenvolver validador de xeque mate
 ### 3.2.3 Desenvolver validador de empate
 ## 3.3 Implementação dos estados do jogo
-### 3.3.1 implementação do enum do tabuleiro 
-### 3.3.2 implementação do enum das peças 
+### 3.3.1 implementação da representação do tabuleiro 
+### 3.3.2 implementação da representação das peças 
 ### 3.3.3 implementação do estado da partida
 ### 3.3.4 implementação dos turnos
 # 4. Inteligência Artificial
