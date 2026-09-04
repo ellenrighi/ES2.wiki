@@ -76,7 +76,6 @@ Executar a movimentação simultânea (Rei e Torre) para o Roque
 ### 3.1.11 Regras de captura en passant
 Registrar o último movimento do peão adversário e permitir a captura en passant apenas no movimento imediatamente seguinte
 ## 3.2 Implementar validador de xeque, xeque mate e empate
-### 3.2.0 Estudar regras de xeque, xeque mate e empate
 ### 3.2.1 Desenvolver validador de xeque
 ### 3.2.2 Desenvolver validador de xeque mate
 ### 3.2.3 Desenvolver validador de empate
