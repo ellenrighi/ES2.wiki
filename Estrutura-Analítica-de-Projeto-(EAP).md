@@ -83,7 +83,7 @@ Registrar o último movimento do peão adversário e permitir a captura en passa
 ### 3.3.1 implementação do enum do tabuleiro 
 ### 3.3.2 implementação do enum das peças 
 ### 3.3.3 implementação do estado da partida
-### 3.3.4 implementação dos turnos da partida
+### 3.3.4 implementação dos turnos
 # 4. Inteligência Artificial
 ## 4.1 Infraestrutura do agente de IA
 ### 4.1.1 Interface do agente
