@@ -20,7 +20,6 @@
 ## 1.7 Monitoramento e Controle
 ### 1.7.1 Burndown Chart (por iteração)
 ### 1.7.2 Análise de Valor Agregado (ao final de cada iteração)
-## 1.8 Apresentações
 # 2. Arquitetura e ambiente
 ## 2.1 Repositório de código
 ### 2.1.1 Inicialização e estruturação do projeto
@@ -49,41 +48,48 @@ Compilar o executável Python (PyInstaller), publicar no GitHub Releases e integ
 ### 2.4.2 Comunicação entre motor , IA e interface 
 # 3. Motor do jogo
 ## 3.1 Implementar regras de movimentação das peças
-### 3.1.0 Estudar regras de movimentação das peças, xeque, xeque mate e empate
-### 3.1.1 Desenvolver validador de limites do tabuleiro e movimentos proibidos
+### 3.1.1 Estudar regras de movimentação das peças, xeque, xeque mate e empate
+### 3.1.2 Desenvolver validador de limites do tabuleiro e movimentos proibidos
 Nenhuma peça pode apontar para fora da matriz do tabuleiro (8x8)
 Não podem haver movimentos que resultem em xeque do próprio rei
-### 3.1.2 Desenvolver validor de colisão de peças e fogo amigo
+### 3.1.3 Desenvolver validor de colisão de peças e fogo amigo
 Impedir movimento para casas já ocupadas por peças da mesma cor
-### 3.1.3 Regras de movimentação do peão
+### 3.1.4 Regras de movimentação do peão
 Avanço de uma casa, opção de avanço duplo no primeiro movimento e captura na diagonal
-### 3.1.4 Regras de movimentação do cavalo
+### 3.1.5 Regras de movimentação do cavalo
 movimento em "L" e permissão exclusiva para pular outras peças
-### 3.1.5 Regras de movimentação do bispo
+### 3.1.6 Regras de movimentação do bispo
 movimentação diagonal e bloqueio de caminho por outras peças
-### 3.1.6 Regras de movimentação da torre
+### 3.1.7 Regras de movimentação da torre
 movimentação em linhas/colunas e bloqueio de caminho
-### 3.1.7 Regras de movimentação da rainha
+### 3.1.8 Regras de movimentação da rainha
 combinação das regras da Torre e do Bispo
-### 3.1.8 Regras de movimentação do rei
+### 3.1.9 Regras de movimentação do rei
 uma casa em qualquer direção
-### 3.1.9 Regras de promoção do peão
+### 3.1.10 Regras de promoção do peão
 Detectar quando o peão alcança a 8ª ou 1ª fileira (dependendo da cor) e permitir a promoção para qualquer peça (exceto rei)
-### 3.1.10 Regras do Roque
+### 3.1.11 Regras do Roque
 Criar flag de "primeiro movimento" para o Rei e para as Torres.
 Validar se o caminho entre o Rei e a Torre está vazio
 Executar a movimentação simultânea (Rei e Torre) para o Roque
-### 3.1.11 Regras de captura en passant
+### 3.1.12 Regras de captura en passant
 Registrar o último movimento do peão adversário e permitir a captura en passant apenas no movimento imediatamente seguinte
+
 ## 3.2 Implementar validador de xeque, xeque mate e empate
 ### 3.2.1 Desenvolver validador de xeque
 ### 3.2.2 Desenvolver validador de xeque mate
 ### 3.2.3 Desenvolver validador de empate
+
 ## 3.3 Implementação dos estados do jogo
 ### 3.3.1 implementação da representação do tabuleiro 
 ### 3.3.2 implementação da representação das peças 
 ### 3.3.3 implementação do estado da partida
 ### 3.3.4 implementação dos turnos
+
+## 4.8 Integração com IA
+### 4.8.1 Jogador × IA
+### 4.8.2 IA × IA
+
 # 4. Inteligência Artificial
 ## 4.1 Infraestrutura do agente de IA
 ### 4.1.1 Interface do agente
@@ -95,16 +101,13 @@ Registrar o último movimento do peão adversário e permitir a captura en passa
 ### 4.2.1 Geração de movimentos
 ### 4.2.2 Seleção aleatória
 ### 4.2.3 Execução da jogada
-### 4.2.4 Integração com interface
 ### 4.2.5 Testes
 
 ## 4.3 Definição da representação do estado e movimentos
 Como o estado do jogo será representado, importante pra aplicar o algoritmo de busca.
-### 4.3.1 Representação do estado (conversa com a 4.1)
-### 4.3.2 Cópia do estado
-### 4.3.3 Aplicação de movimentos
-### 4.3.4 Reversão de movimentos
-### 4.3.5 Geração de sucessores
+### 4.3.1 Aplicação de movimentos
+### 4.3.2 Reversão de movimentos
+### 4.3.3 Geração de sucessores
 
 ## 4.4 Função de avaliação
 Critérios para o algoritmo decidir a sua jogada.
@@ -112,7 +115,6 @@ Critérios para o algoritmo decidir a sua jogada.
 ### 4.4.2 Avaliação posicional
 ### 4.4.3 Mobilidade e controle do centro
 ### 4.4.4 Estados terminais
-### 4.4.5 Composição da avaliação
 
 ## 4.5 Minimax
 Algoritmo de busca mais comumente usado
@@ -131,7 +133,6 @@ Representado como árvore mas não precisa ser estruturalmente uma árvore vai d
 ### 4.6.2 Implementação de Beta
 ### 4.6.3 Condição de poda
 ### 4.6.4 Ordenação de movimentos
-### 4.6.5 Configuração
 ### 4.6.6 Testes de desempenho
 
 ## 4.7 Níveis de dificuldade
@@ -139,19 +140,6 @@ dificuldade básica item 4.2
 ### 4.7.1 Definição dos níveis
 ### 4.7.2 Configuração da profundidade
 ### 4.7.3 Configuração da estratégia
-### 4.7.4 Integração com interface
-
-## 4.8 Integração da IA
-### 4.8.1 Fluxo de turnos
-### 4.8.2 Jogador × IA
-### 4.8.3 IA × IA
-### 4.8.4 Integração com interface
-
-## 4.9 Testes e avaliação
-### 4.9.1 Testes funcionais
-### 4.9.2 Testes de integração
-### 4.9.3 Testes de desempenho
-### 4.9.4 Testes de qualidade das decisões
 
 # 5. Interface Gráfica
 ## 5.1 Estrutura da interface
@@ -188,10 +176,15 @@ dificuldade básica item 4.2
 
 ## 5.8 Fim de jogo
 ### 5.8.1 Exibição do resultado
-### 5.8.2 Reinício ou retorno ao menu
 
 ## 5.9 Testes da interface
 ### 5.9.1 Testes de interação
 ### 5.9.2 Testes de integração
+
+# 6. Apresentações
+## 6.1 Entrega 1
+## 6.2 Entrega 2
+## 6.3 Entrega 3
+
 
 
