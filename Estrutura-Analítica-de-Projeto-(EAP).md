@@ -86,9 +86,9 @@ Registrar o último movimento do peão adversário e permitir a captura en passa
 ### 3.3.3 implementação do estado da partida
 ### 3.3.4 implementação dos turnos
 
-## 4.8 Integração com IA
-### 4.8.1 Jogador × IA
-### 4.8.2 IA × IA
+## 3.4 Integração com IA
+### 3.4.1 Jogador × IA
+### 3.4.2 IA × IA
 
 # 4. Inteligência Artificial
 ## 4.1 Infraestrutura do agente de IA
