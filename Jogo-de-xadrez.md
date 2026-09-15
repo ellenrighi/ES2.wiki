@@ -60,27 +60,14 @@ Os requisitos funcionais foram priorizados utilizando a técnica MoSCoW:
 | **RF19** | Controle de Tempo / Relógio | Permitir configuração de relógio: Sem Tempo, Partida Rápida (10 min), Blitz (5 min \+ 3s de incremento) e Personalizado, disparando derrota por tempo (Flag). | Should |
 | **RF20** | Reiniciar Partida (Reset) | Permitir recomeçar o jogo imediatamente a partir da posição inicial sem necessidade de reiniciar a aplicação. | **Must** |
 
-## **2.4. Módulo 4: Persistência de Dados e Banco Relacional**
+## **2.4. Módulo 4: Interface Gráfica e Feedback Visual**
 
 | ID | Nome do Requisito | Descrição Detalhada do Comportamento | Prioridade |
 | :---- | :---- | :---- | :---- |
-| **RF21** | Cadastro/Perfil do Jogador | Permitir o registro e identificação de perfil com nome, avatar e histórico de pontuação para personalização das estatísticas. | **Must** |
-| **RF22** | Gravação Automática de Partidas | Persistir no banco de dados relacional todas as partidas finalizadas (ID, jogadores, data/hora, resultado, motivo de término, FEN final e texto PGN). | **Must** |
-| **RF23** | Persistência Lance a Lance | Registrar na tabela de lances cada jogada executada com notação SAN, UCI, snapshot FEN após o lance e tempo gasto em milissegundos. | **Must** |
-| **RF24** | Consulta de Histórico com Filtros | Exibir tela de partidas anteriores permitindo filtrar por data, nível de IA enfrentado, resultado (Vitória/Derrota/Empate) e duração. | **Must** |
-| **RF25** | Replay Interativo de Partidas | Permitir carregar qualquer partida do banco e reproduzi-la interativamente através de botões: Primeiro Lance, Anterior, Próximo, Último e Auto-Play. | Should |
-| **RF26** | Exportação e Importação PGN | Permitir exportar a partida em arquivo de texto .pgn compatível com Lichess/Chess.com e importar partidas externas para análise. | Should |
-| **RF27** | Carga e Exportação de FEN | Permitir iniciar uma partida ou tabuleiro de treino a partir de uma string FEN válida inserida pelo usuário. | Could |
-| **RF28** | Dashboard de Estatísticas | Exibir métricas consolidadas: total de jogos, taxa de vitória com brancas/pretas, taxa de vitória por nível de IA e tempo médio por partida. | Should |
-
-## **2.5. Módulo 5: Interface Gráfica e Feedback Visual**
-
-| ID | Nome do Requisito | Descrição Detalhada do Comportamento | Prioridade |
-| :---- | :---- | :---- | :---- |
-| **RF29** | Feedback de Casas Legais | Ao selecionar uma peça, destacar com marcadores visuais no tabuleiro todas as casas de destino legais para onde ela pode se mover. | **Must** |
-| **RF30** | Destaque de Xeque e Último Lance | Realçar visualmente em vermelho a casa do Rei sob xeque e destacar em tom suave as casas de origem e destino da última jogada efetuada. | **Must** |
-| **RF31** | Histórico Lateral em Notação SAN | Exibir em painel lateral a lista de lances em notação algébrica padrão (ex: 1\. e4 e5 2\. Nf3 Nc6), com rolagem automática para o último lance. | **Must** |
-| **RF32** | Efeitos Sonoros e Temas Visuais | Emitir sons para lances normais, capturas, xeques e fim de partida, permitindo habilitar/desabilitar áudio e escolher temas de tabuleiro. | Should |
+| **RF21** | Feedback de Casas Legais | Ao selecionar uma peça, destacar com marcadores visuais no tabuleiro todas as casas de destino legais para onde ela pode se mover. | **Must** |
+| **RF22** | Destaque de Xeque e Último Lance | Realçar visualmente em vermelho a casa do Rei sob xeque e destacar em tom suave as casas de origem e destino da última jogada efetuada. | **Must** |
+| **RF23** | Histórico Lateral em Notação SAN | Exibir em painel lateral a lista de lances em notação algébrica padrão (ex: 1\. e4 e5 2\. Nf3 Nc6), com rolagem automática para o último lance. | **Must** |
+| **RF24** | Efeitos Sonoros e Temas Visuais | Emitir sons para lances normais, capturas, xeques e fim de partida, permitindo habilitar/desabilitar áudio e escolher temas de tabuleiro. | Should |
 
 # **3\. Catálogo Detalhado de Requisitos Não-Funcionais (RNF) — ISO/IEC 25010**
 
