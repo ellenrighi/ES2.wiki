@@ -9,7 +9,6 @@ Projeto: Jogo de Xadrez Single Player (Humano vs IA)
 
 O presente documento estabelece a especificação de requisitos de software (ERS) para o desenvolvimento de um jogo de xadrez single-player (Jogador Humano vs Inteligência Artificial).
 
-A solução incorpora persistência de dados em SGBD relacional estruturado na Terceira Forma Normal (3FN), possibilitando gravação de partidas, replay interativo lance a lance, métricas de desempenho e exportação/importação em notações internacionais (PGN e FEN).
 
 ## **1.1. Metodologia de Priorização e Elicitação**
 
